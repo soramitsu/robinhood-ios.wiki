@@ -4,7 +4,7 @@
 * performing synchronization of the first page of the list when triggered by special event.
 * notifying observers when there are changes or errors during synchronization.
 
-Let's consider usage of data provider based on example. Imagine there is an activity feed where a user can monitor different events and can scroll with pagination to load old events.
+Let's consider usage of data provider based on example. Imagine there is an activity feed where a user can monitor different events and can scroll with pagination to load old events. List Data Provider is designed for such use cases.
 
 ## Initialization
 
