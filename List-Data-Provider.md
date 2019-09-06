@@ -21,7 +21,7 @@ let dataProvider = DataProvider(source: source,
 
 ```
 
-Data provider depends on implementations of data source<link here> and repository<link here>. To configure synchronization logic provide implementation of `DataProviderTriggerProtocol` which triggers data provider when an interested event is detected. As one can see in current example we only interested to run synchronization when new observer is added.
+Data provider depends on implementations of data [source](https://github.com/soramitsu/robinhood-ios/wiki/Data-Source#list-data-provider-source) and repository<link here>. To configure synchronization logic provide implementation of `DataProviderTriggerProtocol` which triggers data provider when an interested event is detected. As one can see in current example we only interested to run synchronization when new observer is added.
 
 ## Handling changes
 
