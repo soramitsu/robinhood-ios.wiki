@@ -6,11 +6,13 @@
 
 Let's consider usage of data provider based on example. Imagine there is an activity feed where a user can monitor different events and can scroll with pagination to load old events.
 
-## Initialization
+## Initialisation
+
+Firstly, we need to initialise our data provider
 
 ## Handling changes
 
-Firstly, we need to initialise our data provider.
+Now, let's add an observer.
 
 ```
 let changesBlock = { [weak self] (changes: [DataProviderChange<Activity>]) -> Void in
