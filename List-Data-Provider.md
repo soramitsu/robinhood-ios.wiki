@@ -21,7 +21,7 @@ let dataProvider = DataProvider(source: source,
 
 ```
 
-Data provider depends on implementations of data source<link here> and repository<link here>. To configure synchronization logic provide implementation of `DataProviderTriggerProtocol` which triggers data provider when needed to update local data. As one can see in current example we only interested to synchronize when new observer is added to data provider.
+Data provider depends on implementations of data source<link here> and repository<link here>. To configure synchronization logic provide implementation of `DataProviderTriggerProtocol` which triggers data provider when needed to update local data. As one can see in current example we only interested to synchronize when new observer is added.
 
 ## Handling changes
 
