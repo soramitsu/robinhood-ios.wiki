@@ -14,28 +14,28 @@ Firstly, we need to initialise our data provider.
 
 ```
 let changesBlock = { [weak self] (changes: [DataProviderChange<Activity>]) -> Void in
-            for let change in changes {
-                switch change {
-                case .insert(let activity):
-                   // handle insertion here
-                case .update(let activity):
-                   // handle update here
-                case .delete(let activityId):
-                   // handle activity remove
-                }
-            }
-        }
+  for let change in changes {
+    switch change {
+      case .insert(let activity):
+        // handle insertion here
+      case .update(let activity):
+        // handle update here
+      case .delete(let activityId):
+      // handle activity remove
+    }
+  }
+}
 
-        let failBlock = { [weak self] (error: Error) -> Void in
-            // handle error here
-        }
+let failBlock = { [weak self] (error: Error) -> Void in
+  // handle error here
+}
 
-        let options = DataProviderObserverOptions(alwaysNotifyOnRefresh: true,
-                                                  waitsInProgressSyncOnAdd: false)
+let options = DataProviderObserverOptions(alwaysNotifyOnRefresh: true,
+                                          waitsInProgressSyncOnAdd: false)
 
-        activityFeedDataProvider.addCacheObserver(self,
-                                                  deliverOn: .main,
-                                                  executing: changesBlock,
-                                                  failing: failBlock,
-                                                  options: options)
+activityFeedDataProvider.addCacheObserver(self,
+                                          deliverOn: .main,
+                                          executing: changesBlock,
+                                          failing: failBlock,
+                                          options: options)
 ```
