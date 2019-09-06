@@ -4,4 +4,4 @@ Robinhood is a library which is aimed to solve the following everyday problem: d
 
 # Why did we create Robinhood?
 
-We didn't find any open source solutions to satisfy our needs. Native NSURLCache solution only caches responses without refreshing them. NSCache just stores data in memory and manages expiration time. However we need a combination of them with ability to persistent data and trigger refresh by event notifying observers when there are any changes.
+We didn't find any open source solutions to satisfy our needs. Native NSURLCache solution only caches responses without refreshing them. NSCache just stores data in memory and manages expiration time. However we need a combination of them with ability to persistent data and trigger refresh by event. Finally, we need to support notifications to observers when there are changes after synchronization.
