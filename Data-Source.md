@@ -36,3 +36,5 @@ let source = AnyDataSource(base: self, fetchByPage: fetchByPage, fetchById: fetc
 ...
 
 ```
+
+As one can see we construct blocks which returns [network operations](https://github.com/soramitsu/robinhood-ios/wiki/Operations) to fetch list of objects and object by identifier. This blocks are executed internally when source needs to communicate with remote server.
