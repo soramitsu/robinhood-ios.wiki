@@ -1,1 +1,3 @@
-Welcome to the robinhood-ios wiki!
+# What is Robinhood?
+
+# Why we did create Robinhood?
