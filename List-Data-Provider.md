@@ -59,7 +59,7 @@ func setupDataProvider() {
 
 Most important part here is ```options``` parameter. In current setup we want to be always notified when synchronization completes. More precisely, updateBlock will be executed even with empty updates list and failure closure will be executed when synchronization completes with error. Switching first parameter to false allows to receive only not empty list of changes and ignore any errors (except ones occurring when data provider tries to add an observer). The second parameter controls whether observer adding procedure must wait until in progress synchronization completes.
 
-## Pagination
+## Paginating
 
 Remember list data provider caches only the first page of the list however one can use ```fetch(page:completionBlock:)``` to fetch any page. If it is the first page than data provider tries to fetch it from the repository first and goes to the remote source only in case of empty result. One more remark for the method is that **it doesn't modify repository** to avoid conflicts with main synchronization mechanism.
 
@@ -103,6 +103,6 @@ func setupDataProvider() {
 
 One more remark: there is no need to store a list of activities locally, because it can be accessed via ```differenceCalculator.allItems``` property.
 
-## Reload Data
+## Reloading
 
-Usually, we also want to allow user to refresh data, for example, using pull-to-refresh feature. We recommend to handle it by calling ```dataProvider.refresh()``` method which tries to manually synchronize the first page and deliver changes to corresponding closure set when observer is added to data provider.
+Usually, we also want to allow user to refresh data, for example, using pull-to-refresh feature. We recommend to handle it by calling ```dataProvider.refresh()``` method which tries to manually synchronize the first page and deliver changes to corresponding closure passed when observer is added to data provider.
