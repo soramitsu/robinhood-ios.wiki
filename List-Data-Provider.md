@@ -77,7 +77,7 @@ func loadNext() {
 
 ## Animating Changes
 
-In iOS application we usually display list of data using UITableView or UICollectionView. However it is not trivial to apply animation when there are changes because one need to calculate which rows/sections are changed. To overcome the problem we recommend to use ```ListDifferenceCalculator``` class.
+In iOS application, we usually display a list of data using UITableView or UICollectionView. However it is not trivial to apply animation when there are changes because one need to calculate which rows/sections are changed. To overcome the problem we recommend to use ```ListDifferenceCalculator``` class. Here is a small example to start with:
 
 ```
 func configureDifferenceCalculator() {
