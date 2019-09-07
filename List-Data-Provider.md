@@ -55,4 +55,4 @@ dataProvider.addCacheObserver(self,
                               options: options)
 ```
 
-Most important part here is ```options``` parameter. In current setup we want to be always notified when synchronization completes. More precisely, updateBlock will be executed even with empty updates list and failure block will be executed when synchronization completes with error. Switching first parameter to false allows to receive only not empty list of changes and ignore any errors. The second parameter controls whether observer adding procedure must wait until in progress synchronization completes.
+Most important part here is ```options``` parameter. In current setup we want to be always notified when synchronization completes. More precisely, updateBlock will be executed even with empty updates list and failure block will be executed when synchronization completes with error. Switching first parameter to false allows to receive only not empty list of changes and ignore any errors (except ones occurring when data provider tries to add an observer). The second parameter controls whether observer adding procedure must wait until in progress synchronization completes.
