@@ -56,3 +56,19 @@ dataProvider.addCacheObserver(self,
 ```
 
 Most important part here is ```options``` parameter. In current setup we want to be always notified when synchronization completes. More precisely, updateBlock will be executed even with empty updates list and failure block will be executed when synchronization completes with error. Switching first parameter to false allows to receive only not empty list of changes and ignore any errors (except ones occurring when data provider tries to add an observer). The second parameter controls whether observer adding procedure must wait until in progress synchronization completes.
+
+## Pagination
+
+Remember list data provider caches only the first page of the list however one can use ```fetch(page:completionBlock:)``` to fetch any page. If it is the first page than data provider tries to fetch it from the repository first and goes to the remote source only in case of empty result. One more remark for the method is that **it doesn't modify repository** to avoid conflicts with main synchronization mechanism.
+
+```
+func loadNext() {
+  guard canFetchNext else {
+    return
+  }
+
+  dataProvider.fetchPage(page: currentPage + 1) { (result, error) in
+    // handle new page
+  }
+}
+```
