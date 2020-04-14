@@ -1,5 +1,7 @@
-From the integration perspective List data provider interface can be described by the following diagrams:
-
-![DataProvider](images/DataProvider.png)
+From the integration perspective List data provider interface can be described by the following diagram:
 
 ![DataProviderProtocol](images/DataProviderProtocol.png)
+
+Client application instantiates concrete implementation of the interface described by the diagram:
+
+![DataProvider](images/DataProvider.png)
