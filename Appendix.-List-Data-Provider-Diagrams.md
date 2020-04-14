@@ -1,1 +1,1 @@
-![High level List Data Provider class diagram](/images/DataProviderProtocol.png)
+![High level List Data Provider class diagram](images/DataProviderProtocol.png)
