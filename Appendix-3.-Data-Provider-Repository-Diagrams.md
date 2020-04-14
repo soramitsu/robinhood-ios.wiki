@@ -6,7 +6,7 @@ Repository is important part of the framework taking responsibility for data sto
 As can be seen repository depends on database service implementation:
 
 
-![](images/CoreDataRepository.png)
+![](images/CoreDataService.png)
 
 
 However a client application can implement special protocol to provide separate data storage to use together with data providers:
