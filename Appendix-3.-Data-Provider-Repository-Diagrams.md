@@ -1,2 +1,2 @@
 Repository is important part of the framework taking responsibility for data storage. Currently only Core Data based implementation exist which diagram is provided below:
-![](images/DataProviderRepository.png)
+![](images/CoreDataRepository.png)
