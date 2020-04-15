@@ -6,6 +6,10 @@ Client application instantiates concrete implementation of the interface describ
 
 ![DataProvider](images/DataProvider.png)
 
-Sequence diagram below describes flow when data refresh is triggered to new observer is adding event:
+List Data Provider depends on the data source which client's responsibility to implement and inject. Detailed diagram of the protocol is provided below:
+
+![DataProviderSource](images/DataProviderSource.png)
+
+Sequence diagram below describes flow when data refresh is triggered to new observer adding event:
 
 ![DataProvider-AddObserver](images/DataProvider-AddObserver.png)
