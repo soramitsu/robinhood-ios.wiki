@@ -6,6 +6,6 @@ Client application instantiates concrete implementation of the interface describ
 
 ![DataProvider](images/DataProvider.png)
 
-Sequence diagram below describes flow when data refresh is triggered when new observer is added:
+Sequence diagram below describes flow when data refresh is triggered to new observer is adding event:
 
 ![DataProvider-AddObserver](images/DataProvider-AddObserver.png)
